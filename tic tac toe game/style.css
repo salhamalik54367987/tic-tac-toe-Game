@@ -1,0 +1,59 @@
+body {
+  background-color: #548687;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+/* board as 3x3 grid */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px; /* spacing between cells */
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* each cell */
+.cell {
+  background-color: bisque;
+  border: none;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+  color: #b0413e;
+}
+
+#restartButton, #newButton {
+  margin-top: 20px;
+  padding: 1rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border-radius: 1rem;
+  border: none;
+  background-color: #191913;
+  color: white;
+}
+
+#message {
+  color: white;
+  font-size: 8vmin;
+}
+
+.msg-container {
+  height: 30vmin;
+}
+
+.hide {
+  display: none;
+}
